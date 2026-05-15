@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+core/__init__.py
+core/compiler.py
+core/lexer.py
+core/parser.py
+guruscript.egg-info/PKG-INFO
+guruscript.egg-info/SOURCES.txt
+guruscript.egg-info/dependency_links.txt
+guruscript.egg-info/entry_points.txt
+guruscript.egg-info/requires.txt
+guruscript.egg-info/top_level.txt

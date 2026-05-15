@@ -17,7 +17,6 @@ def run_code(code, name):
     module = compiler.module
 
     module.triple = llvm.get_default_triple()
-    llvm.initialize()
     llvm.initialize_native_target()
     llvm.initialize_native_asmprinter()
 
