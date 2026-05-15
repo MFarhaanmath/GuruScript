@@ -102,7 +102,7 @@ simply simply (i < 3) do(
 Keep your phone in the bag and clone the repository:
 
 ```bash
-git clone [https://github.com/MFarhaanmath/GuruScript.git](https://github.com/MFarhaanmath/GuruScript/.git)
+pip install guruscript
 
 ```
 
