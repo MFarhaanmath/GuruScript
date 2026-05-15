@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guruscript"
+version = "1.0.0"
+description = "A toy programming language compiled via LLVM based on legendary classroom catchphrases."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "sly",
+    "llvmlite"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+guru = "guru_cli:main"
