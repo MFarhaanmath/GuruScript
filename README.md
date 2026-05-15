@@ -1,5 +1,3 @@
-```python
-markdown_content = """# GuruScript (.gs)
 
 The most disciplined programming language in the ecosystem. GuruScript ensures that every developer maintains the decorum of a classroom environment. If your code isn't silent, it goes straight to fast track semester
 
